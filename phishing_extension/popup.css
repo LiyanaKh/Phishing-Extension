@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 260px;
+    padding: 10px;
+}
+
+h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+#url {
+    font-size: 12px;
+    word-break: break-all;
+}
+
+#result-box {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.safe {
+    background-color: #e6f7e6;
+    color: #1a7f1a;
+}
+
+.phishing {
+    background-color: #fdeaea;
+    color: #b30000;
+}
